@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HDV Auto — Garage automobile à Choisy-le-Roi | Entretien, réparation, diagnostic</title>
+<meta name="description" content="HDV Auto, garage automobile indépendant à Choisy-le-Roi (94600). Entretien, réparation, diagnostic électronique, freinage et mécanique générale pour tous véhicules. 6 Rue Alphonse Brault.">
+<meta name="keywords" content="garage automobile Choisy-le-Roi, mécanicien Choisy-le-Roi, réparation auto 94600, entretien voiture Val-de-Marne, diagnostic électronique auto">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.hdv-auto.fr/">
+
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="HDV Auto — Garage automobile à Choisy-le-Roi">
+<meta property="og:description" content="Entretien, réparation, diagnostic et mécanique générale pour tous types de véhicules. 6 Rue Alphonse Brault, 94600 Choisy-le-Roi.">
+<meta property="og:locale" content="fr_FR">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23122544'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "HDV Auto",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6 Rue Alphonse Brault",
+    "addressLocality": "Choisy-le-Roi",
+    "postalCode": "94600",
+    "addressCountry": "FR"
+  },
+  "telephone": "+33148527217",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.3",
+    "reviewCount": "100"
+  },
+  "areaServed": "Choisy-le-Roi"
+}
+</script>
+
+<style>
+  :root{
+    --navy:#122544;
+    --navy-2:#1B3A63;
+    --ink:#1B1E24;
+    --anthracite:#2B2F36;
+    --anthracite-soft:#565B63;
+    --white:#FFFFFF;
+    --bg-soft:#F4F5F7;
+    --bg-soft-2:#EEF0F3;
+    --line:#E1E3E8;
+    --accent:#C2611F;
+    --accent-dark:#9C4E18;
+    --radius:10px;
+    --container:1180px;
+    --shadow:0 18px 40px -22px rgba(18,37,68,0.35);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;color:var(--anthracite);font-family:'IBM Plex Sans',sans-serif;font-size:16px;line-height:1.65;background:var(--white);-webkit-font-smoothing:antialiased;}
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{margin:0;padding:0;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;font-weight:600;line-height:1.18;margin:0;color:var(--navy);letter-spacing:0.01em;}
+  p{margin:0;}
+  button{font-family:inherit;cursor:pointer;}
+
+  .container{max-width:var(--container);margin:0 auto;padding:0 24px;}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);font-weight:500;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+
+  .section-pad{padding:88px 0;}
+  .section-head{max-width:640px;margin-bottom:48px;}
+  .section-head .eyebrow{margin-bottom:14px;display:block;}
+  .section-head h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:14px;}
+  .section-head p{color:var(--anthracite-soft);font-size:1.02rem;}
+  .bg-soft{background:var(--bg-soft);}
+
+  /* ---------- visually hidden ---------- */
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* ---------- focus ---------- */
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:2px;
+  }
+
+  /* ---------- header ---------- */
+  header.site-header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,255,255,0.97);
+    border-bottom:1px solid var(--line);
+    backdrop-filter:saturate(180%) blur(6px);
+  }
+  .header-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    height:78px;
+  }
+  .logo{display:flex; align-items:center; gap:12px;}
+  .logo-mark{
+    width:42px;height:42px;border-radius:8px;background:var(--navy);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--white);font-family:'Oswald',sans-serif;font-weight:700;font-size:1.15rem;
+    flex-shrink:0;
+  }
+  .logo-text{display:flex;flex-direction:column;line-height:1.1;}
+  .logo-text strong{font-family:'Oswald',sans-serif;font-weight:600;font-size:1.18rem;color:var(--navy);letter-spacing:0.02em;}
+  .logo-text span{font-family:'IBM Plex Mono',monospace;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--anthracite-soft);}
+
+  nav.main-nav{display:flex; align-items:center; gap:34px;}
+  nav.main-nav a{
+    font-size:0.95rem; font-weight:500; color:var(--anthracite);
+    position:relative; padding:6px 0;
+  }
+  nav.main-nav a::after{
+    content:""; position:absolute; left:0; right:0; bottom:0; height:2px;
+    background:var(--accent); transform:scaleX(0); transition:transform .18s ease;
+    transform-origin:left;
+  }
+  nav.main-nav a:hover::after{transform:scaleX(1);}
+
+  .header-right{display:flex;align-items:center;gap:18px;}
+  .call-btn{
+    display:inline-flex; align-items:center; gap:9px;
+    background:var(--navy); color:var(--white);
+    padding:11px 18px; border-radius:7px;
+    font-family:'Oswald',sans-serif; font-weight:500; font-size:0.92rem;
+    letter-spacing:0.03em;
+    transition:background .18s ease;
+  }
+  .call-btn:hover{background:var(--navy-2);}
+  .call-btn svg{width:16px;height:16px;flex-shrink:0;}
+
+  .nav-toggle{
+    display:none; background:none; border:none; width:40px;height:40px;
+    border-radius:6px; align-items:center; justify-content:center;
+  }
+  .nav-toggle span, .nav-toggle::before, .nav-toggle::after{
+    content:""; display:block; width:21px; height:2px; background:var(--navy);
+    position:relative; transition:transform .2s ease, opacity .2s ease;
+  }
+  .nav-toggle::before{margin-bottom:5px;}
+  .nav-toggle::after{margin-top:5px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:linear-gradient(180deg,var(--white) 0%, var(--bg-soft) 100%);
+    padding:64px 0 0;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.05fr 0.95fr; gap:56px; align-items:center;
+    padding-bottom:64px;
+  }
+  .hero-eyebrow{margin-bottom:18px;}
+  .hero h1{font-size:clamp(2.1rem,4.4vw,3.15rem); margin-bottom:20px; max-width:560px;}
+  .hero-sub{font-size:1.12rem; color:var(--anthracite-soft); max-width:520px; margin-bottom:32px;}
+  .hero-actions{display:flex; gap:16px; flex-wrap:wrap; margin-bottom:30px;}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:14px 26px; border-radius:7px;
+    font-family:'Oswald',sans-serif; font-weight:500; font-size:0.96rem;
+    letter-spacing:0.02em; border:1.5px solid transparent;
+    transition:background .18s ease, color .18s ease, border-color .18s ease;
+  }
+  .btn svg{width:17px;height:17px;flex-shrink:0;}
+  .btn-primary{background:var(--navy); color:var(--white);}
+  .btn-primary:hover{background:var(--navy-2);}
+  .btn-outline{background:transparent; color:var(--navy); border-color:var(--navy);}
+  .btn-outline:hover{background:var(--navy); color:var(--white);}
+  .btn-accent{background:var(--accent); color:var(--white);}
+  .btn-accent:hover{background:var(--accent-dark);}
+
+  .trust-strip{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .stars{display:inline-flex; gap:2px;}
+  .stars svg{width:16px;height:16px;}
+  .trust-strip .mono{font-size:0.92rem; color:var(--anthracite);}
+  .trust-strip .muted{color:var(--anthracite-soft); font-size:0.92rem;}
+
+  .hero-media{position:relative;}
+  .hero-photo-frame{
+    border-radius:var(--radius); overflow:hidden; border:1px solid var(--line);
+    box-shadow:var(--shadow);
+  }
+  .hero-photo-frame img{width:100%; height:420px; object-fit:cover;}
+  .hero-caption{
+    margin-top:10px; font-family:'IBM Plex Mono',monospace; font-size:0.74rem;
+    color:var(--anthracite-soft); letter-spacing:0.02em;
+  }
+
+  /* hazard stripe — signature element, used sparingly */
+  .stripe-divider{
+    height:7px; width:100%;
+    background:repeating-linear-gradient(135deg, var(--navy) 0 18px, var(--accent) 18px 36px);
+  }
+
+  /* ---------- presentation ---------- */
+  .about-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:start;}
+  .about-text p{margin-bottom:18px; color:var(--anthracite); font-size:1.02rem;}
+  .about-text p:last-child{margin-bottom:0;}
+
+  .about-card{
+    background:var(--navy); color:var(--white); border-radius:var(--radius);
+    padding:34px; display:flex; flex-direction:column; gap:22px;
+  }
+  .about-card .stat{display:flex; flex-direction:column; gap:2px;}
+  .about-card .stat strong{font-family:'IBM Plex Mono',monospace; font-size:1.9rem; font-weight:500;}
+  .about-card .stat span{font-size:0.86rem; color:#C9D3E2;}
+  .about-card hr{border:none; border-top:1px solid rgba(255,255,255,0.15); margin:0;}
+
+  /* ---------- services ---------- */
+  .services-grid{
+    display:grid; grid-template-columns:repeat(4, 1fr); gap:22px;
+  }
+  .service-card{
+    background:var(--white); border:1px solid var(--line); border-radius:var(--radius);
+    padding:28px 24px; position:relative; overflow:hidden;
+    transition:box-shadow .18s ease, border-color .18s ease, transform .18s ease;
+  }
+  .service-card::before{
+    content:""; position:absolute; top:0; left:0; right:0; height:3px;
+    background:var(--accent); transform:scaleX(0); transition:transform .18s ease;
+    transform-origin:left;
+  }
+  .service-card:hover{box-shadow:var(--shadow); border-color:transparent; transform:translateY(-3px);}
+  .service-card:hover::before{transform:scaleX(1);}
+  .service-icon{
+    width:48px;height:48px;border-radius:9px;background:var(--bg-soft);
+    display:flex;align-items:center;justify-content:center; margin-bottom:18px;
+    color:var(--navy);
+  }
+  .service-icon svg{width:24px;height:24px;}
+  .service-card h3{font-size:1.08rem; margin-bottom:9px;}
+  .service-card p{font-size:0.92rem; color:var(--anthracite-soft); margin:0;}
+
+  /* ---------- why us ---------- */
+  .why-section{
+    background-color:var(--bg-soft);
+    background-image:radial-gradient(circle, rgba(18,37,68,0.09) 1px, transparent 1px);
+    background-size:18px 18px;
+  }
+  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:22px;}
+  .why-card{
+    background:var(--white); border:1px solid var(--line); border-radius:var(--radius);
+    padding:30px 24px;
+  }
+  .why-check{
+    width:34px;height:34px;border-radius:50%; background:var(--navy); color:var(--white);
+    display:flex;align-items:center;justify-content:center; margin-bottom:16px;
+  }
+  .why-check svg{width:16px;height:16px;}
+  .why-card strong{display:block; font-family:'IBM Plex Mono',monospace; font-size:1.5rem; color:var(--navy); margin-bottom:4px;}
+  .why-card p{font-size:0.92rem; color:var(--anthracite-soft); margin:0;}
+
+  /* ---------- reviews ---------- */
+  .rating-banner{
+    display:flex; align-items:center; gap:28px; flex-wrap:wrap;
+    padding:30px 32px; background:var(--white); border:1px solid var(--line);
+    border-radius:var(--radius); margin-bottom:40px;
+  }
+  .rating-score{font-family:'IBM Plex Mono',monospace; font-size:2.6rem; color:var(--navy); font-weight:500; line-height:1;}
+  .rating-meta{display:flex; flex-direction:column; gap:6px;}
+  .rating-meta .stars svg{width:18px;height:18px;}
+  .rating-meta span{font-size:0.92rem; color:var(--anthracite-soft);}
+
+  .reviews-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .review-card{
+    background:var(--white); border:1px solid var(--line); border-radius:var(--radius);
+    padding:26px 24px;
+  }
+  .review-card .stars{margin-bottom:14px;}
+  .review-card .stars svg{width:15px;height:15px;}
+  .review-card p{font-size:0.96rem; color:var(--anthracite); margin-bottom:18px; font-style:italic;}
+  .review-foot{display:flex; align-items:center; justify-content:space-between; font-size:0.84rem; color:var(--anthracite-soft);}
+  .review-foot .name{font-weight:600; color:var(--anthracite); font-style:normal;}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid; grid-template-columns:0.85fr 1.15fr; gap:48px; align-items:start;}
+  .info-block{display:flex; gap:16px; margin-bottom:26px;}
+  .info-block:last-of-type{margin-bottom:0;}
+  .info-icon{
+    width:42px;height:42px;border-radius:8px;background:var(--bg-soft);
+    display:flex;align-items:center;justify-content:center; flex-shrink:0; color:var(--navy);
+  }
+  .info-icon svg{width:20px;height:20px;}
+  .info-text strong{display:block; font-family:'Oswald',sans-serif; font-size:1.02rem; color:var(--navy); margin-bottom:4px; font-weight:500;}
+  .info-text p{font-size:0.95rem; color:var(--anthracite-soft);}
+  .info-text .mono{font-size:0.95rem; color:var(--anthracite);}
+
+  .map-frame{
+    margin-top:30px; border-radius:var(--radius); overflow:hidden; border:1px solid var(--line);
+  }
+  .map-frame iframe{width:100%; height:260px; border:0; display:block;}
+
+  .contact-form{
+    background:var(--white); border:1px solid var(--line); border-radius:var(--radius);
+    padding:34px;
+  }
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:18px;}
+  .field{display:flex; flex-direction:column; gap:7px;}
+  .field.full{grid-column:1 / -1;}
+  .field label{font-size:0.85rem; font-weight:500; color:var(--anthracite);}
+  .field input, .field textarea{
+    border:1px solid var(--line); border-radius:6px; padding:12px 14px;
+    font-family:'IBM Plex Sans',sans-serif; font-size:0.95rem; color:var(--ink);
+    background:var(--bg-soft);
+  }
+  .field input:focus, .field textarea:focus{border-color:var(--navy); background:var(--white);}
+  .field textarea{resize:vertical; min-height:120px;}
+  .form-note{font-size:0.82rem; color:var(--anthracite-soft); margin-top:14px;}
+  .form-success{
+    display:none; background:#EFF6EE; border:1px solid #BFE0BC; color:#2E5E2A;
+    padding:16px 18px; border-radius:7px; font-size:0.92rem; margin-top:18px;
+  }
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink); color:#D7DAE0;}
+  .footer-inner{padding:56px 0 30px; display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px;}
+  .footer-logo{display:flex; align-items:center; gap:12px; margin-bottom:16px;}
+  .footer-logo .logo-mark{background:var(--accent);}
+  .footer-logo strong{font-family:'Oswald',sans-serif; font-size:1.1rem; color:var(--white); font-weight:600;}
+  .footer-col p, .footer-col li{font-size:0.9rem; color:#AEB3BD; margin-bottom:10px; line-height:1.6;}
+  .footer-col h4{font-family:'Oswald',sans-serif; color:var(--white); font-size:0.92rem; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:18px; font-weight:500;}
+  .footer-col a:hover{color:var(--white);}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.1); padding:22px 0; display:flex;
+    justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;
+  }
+  .footer-bottom p{font-size:0.8rem; color:#8E939E; margin:0;}
+  .legal-links{display:flex; gap:18px;}
+  .legal-links summary{font-size:0.8rem; color:#AEB3BD; cursor:pointer; list-style:none;}
+  .legal-links summary::-webkit-details-marker{display:none;}
+  .legal-links summary:hover{color:var(--white);}
+  .legal-detail{position:relative;}
+  .legal-detail[open] summary{color:var(--white);}
+  .legal-popup{
+    font-size:0.82rem; color:#C7CBD3; line-height:1.6; max-width:480px;
+    background:#22262E; border:1px solid rgba(255,255,255,0.08); border-radius:8px;
+    padding:16px 18px; margin-top:10px;
+  }
+
+  /* ===================== RESPONSIVE ===================== */
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr; gap:40px;}
+    .hero-media{order:-1;}
+    .about-grid{grid-template-columns:1fr;}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .why-grid{grid-template-columns:repeat(2,1fr);}
+    .reviews-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .footer-inner{grid-template-columns:1fr 1fr;}
+  }
+
+  @media (max-width:760px){
+    nav.main-nav{
+      position:fixed; top:78px; left:0; right:0; background:var(--white);
+      flex-direction:column; align-items:flex-start; gap:0; border-bottom:1px solid var(--line);
+      max-height:0; overflow:hidden; transition:max-height .25s ease; padding:0 24px;
+    }
+    nav.main-nav.open{max-height:320px; padding:14px 24px 20px;}
+    nav.main-nav a{width:100%; padding:13px 0; border-bottom:1px solid var(--line);}
+    .nav-toggle{display:flex; flex-direction:column; align-items:center; justify-content:center;}
+    .header-right .call-btn span.call-label{display:none;}
+    .services-grid{grid-template-columns:1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .form-row{grid-template-columns:1fr;}
+    .footer-inner{grid-template-columns:1fr; padding:46px 0 24px;}
+    .section-pad{padding:60px 0;}
+    .rating-banner{flex-direction:column; align-items:flex-start;}
+  }
+
+  .nav-toggle.is-open span{display:none;}
+  .nav-toggle.is-open::before{transform:translateY(3.5px) rotate(45deg);}
+  .nav-toggle.is-open::after{transform:translateY(-3.5px) rotate(-45deg);}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">H</span>
+      <span class="logo-text">
+        <strong>HDV Auto</strong>
+        <span>Garage automobile · Choisy-le-Roi</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#top">Accueil</a>
+      <a href="#services">Services</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#avis">Avis clients</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-right">
+      <a href="tel:0148527217" class="call-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4l2 5-2.5 2a11 11 0 0 0 6.5 6.5l2-2.5 5 2v4a2 2 0 0 1-2 2c-9 0-16-7-16-16a2 2 0 0 1 2-2z"/></svg>
+        <span class="call-label">01 48 52 72 17</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow hero-eyebrow">Garage indépendant — Choisy-le-Roi (94)</span>
+        <h1>Votre garage automobile de confiance à Choisy-le-Roi</h1>
+        <p class="hero-sub">Entretien, réparation, diagnostic et mécanique générale pour tous types de véhicules.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Prendre rendez-vous
+          </a>
+          <a href="tel:0148527217" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4l2 5-2.5 2a11 11 0 0 0 6.5 6.5l2-2.5 5 2v4a2 2 0 0 1-2 2c-9 0-16-7-16-16a2 2 0 0 1 2-2z"/></svg>
+            Nous appeler
+          </a>
+        </div>
+        <div class="trust-strip">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z" opacity="0.35"/></svg>
+          </span>
+          <span class="mono">4,3/5</span>
+          <span class="muted">— plus de 100 avis clients</span>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-photo-frame">
+          <img src="https://images.unsplash.com/photo-1723099971299-3789db53604c?auto=format&fit=crop&w=1200&q=80" alt="Véhicule sur pont élévateur dans un atelier de réparation automobile" loading="eager">
+        </div>
+        <p class="hero-caption">Atelier HDV Auto — Choisy-le-Roi</p>
+      </div>
+    </div>
+    <div class="stripe-divider"></div>
+  </section>
+
+  <!-- PRESENTATION -->
+  <section class="section-pad" id="a-propos">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="eyebrow">Qui sommes-nous</span>
+        <h2 style="margin:14px 0 22px; font-size:clamp(1.7rem,3vw,2.3rem);">HDV Auto, un savoir-faire reconnu</h2>
+        <p>Situé à Choisy-le-Roi, HDV Auto accompagne les automobilistes dans l'entretien et la réparation de leur véhicule. Notre équipe met son expertise au service de votre sécurité avec des interventions rapides, transparentes et adaptées à vos besoins.</p>
+        <p>Nous privilégions un travail de qualité, des diagnostics précis et un accompagnement personnalisé afin de garantir votre satisfaction.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="stat">
+          <strong>4,3/5</strong>
+          <span>Note moyenne sur plus de 100 avis clients</span>
+        </div>
+        <hr>
+        <div class="stat">
+          <strong>08h–18h</strong>
+          <span>Du lundi au vendredi, accueil sans rendez-vous</span>
+        </div>
+        <hr>
+        <div class="stat">
+          <strong>94600</strong>
+          <span>Choisy-le-Roi, 6 Rue Alphonse Brault</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section-pad bg-soft" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Nos prestations</span>
+        <h2>Des interventions couvrant l'ensemble de la mécanique</h2>
+        <p>Du contrôle de routine à la réparation plus technique, chaque intervention est précédée d'un diagnostic clair.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.2 2.2-2-2 2.2-2.2z"/></svg></div>
+          <h3>Révision et entretien</h3>
+          <p>Vidange, filtres, niveaux et contrôles périodiques selon le carnet constructeur de votre véhicule.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></div>
+          <h3>Diagnostic électronique</h3>
+          <p>Lecture des voyants et codes défaut pour identifier précisément l'origine d'une panne avant de la traiter.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+          <h3>Freinage</h3>
+          <p>Contrôle, remplacement des plaquettes, disques et liquide de frein pour une sécurité optimale.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="17" r="3"/><path d="M11 11l4 4"/></svg></div>
+          <h3>Embrayage</h3>
+          <p>Diagnostic et remplacement du kit d'embrayage en cas d'usure ou de patinage à la conduite.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16M5 4l4 2-4 2M5 10l4 2-4 2M5 16l4 2-4 2M19 4v16"/></svg></div>
+          <h3>Suspension et amortisseurs</h3>
+          <p>Vérification de la tenue de route et remplacement des éléments de suspension fatigués.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="13" height="11" rx="1.5"/><path d="M17 10h3v5h-3M7 7V5h6v2M8 12h5"/></svg></div>
+          <h3>Moteur</h3>
+          <p>Recherche de panne, réparation et remise en état des organes mécaniques du moteur.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.2 6.5l15.6 11M19.8 6.5L4.2 17.5"/></svg></div>
+          <h3>Climatisation</h3>
+          <p>Contrôle du circuit, recharge de gaz et entretien pour un système de climatisation efficace.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6a1 1 0 0 1 1 1v1H8V5a1 1 0 0 1 1-1z"/><rect x="5" y="6" width="14" height="15" rx="1.5"/><path d="M8.5 13l2 2 4-4.5"/></svg></div>
+          <h3>Pré-contrôle technique</h3>
+          <p>Vérification des points de contrôle technique avant passage au centre agréé.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POURQUOI NOUS CHOISIR -->
+  <section class="section-pad why-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Pourquoi nous choisir</span>
+        <h2>Une organisation pensée pour votre tranquillité</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <strong>100+</strong>
+          <p>Avis clients déposés sur notre activité au fil des années.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <strong>Diagnostic</strong>
+          <p>Précis et expliqué clairement avant toute décision d'intervention.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <strong>Tarifs</strong>
+          <p>Transparents, avec un devis détaillé communiqué avant réparation.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <strong>Intervention</strong>
+          <p>Rapide, avec une prise en charge adaptée aux disponibilités de l'atelier.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS CLIENTS -->
+  <section class="section-pad" id="avis">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Avis clients</span>
+        <h2>Ce que disent les automobilistes de Choisy-le-Roi</h2>
+      </div>
+
+      <div class="rating-banner">
+        <span class="rating-score">4,3/5</span>
+        <div class="rating-meta">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z" opacity="0.35"/></svg>
+          </span>
+          <span>Basée sur plus de 100 avis clients</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+          </span>
+          <p>« Garage sérieux et professionnel. Travail rapide et tarifs raisonnables. »</p>
+          <div class="review-foot"><span class="name">Karim B.</span><span>Client vérifié</span></div>
+        </div>
+
+        <div class="review-card">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+          </span>
+          <p>« Excellent accueil et très bonne prise en charge de mon véhicule. »</p>
+          <div class="review-foot"><span class="name">Sophie L.</span><span>Client vérifié</span></div>
+        </div>
+
+        <div class="review-card">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="#C2611F"><path d="M10 1l2.6 5.8 6.2.6-4.7 4.2 1.4 6.1L10 14.8 4.5 17.7l1.4-6.1L1.2 7.4l6.2-.6L10 1z" opacity="0.35"/></svg>
+          </span>
+          <p>« Des mécaniciens compétents qui prennent le temps d'expliquer les réparations. »</p>
+          <div class="review-foot"><span class="name">Nicolas R.</span><span>Client vérifié</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section-pad bg-soft" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>Venez nous rencontrer ou prenez rendez-vous</h2>
+        <p>Atelier accessible en semaine sans rendez-vous ; le samedi se planifie à l'avance.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-block">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.4 7-12a7 7 0 0 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <div class="info-text">
+              <strong>Adresse</strong>
+              <p>6 Rue Alphonse Brault<br>94600 Choisy-le-Roi</p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4l2 5-2.5 2a11 11 0 0 0 6.5 6.5l2-2.5 5 2v4a2 2 0 0 1-2 2c-9 0-16-7-16-16a2 2 0 0 1 2-2z"/></svg></div>
+            <div class="info-text">
+              <strong>Téléphone</strong>
+              <p class="mono"><a href="tel:0148527217">01 48 52 72 17</a></p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+            <div class="info-text">
+              <strong>Horaires</strong>
+              <p class="mono">Lun – Ven : 08h00 – 18h00</p>
+              <p class="mono">Samedi : sur rendez-vous</p>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe src="https://www.google.com/maps?q=6+Rue+Alphonse+Brault,+94600+Choisy-le-Roi&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localisation de HDV Auto, 6 Rue Alphonse Brault, Choisy-le-Roi"></iframe>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="field">
+              <label for="f-nom">Nom</label>
+              <input type="text" id="f-nom" name="nom" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="f-tel">Téléphone</label>
+              <input type="tel" id="f-tel" name="telephone" required autocomplete="tel">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field full">
+              <label for="f-email">Email</label>
+              <input type="email" id="f-email" name="email" required autocomplete="email">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field full">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" required placeholder="Décrivez votre besoin ou la panne constatée."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-accent" style="width:100%; justify-content:center;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            Envoyer
+          </button>
+          <p class="form-note">Réponse sous 24h ouvrées. Pour une urgence, appelez directement le 01 48 52 72 17.</p>
+          <div class="form-success" id="form-success">Votre message a bien été envoyé. Nous revenons vers vous rapidement.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <div class="footer-logo">
+        <span class="logo-mark">H</span>
+        <strong>HDV Auto</strong>
+      </div>
+      <p>Garage automobile indépendant à Choisy-le-Roi. Entretien, réparation, diagnostic et mécanique générale pour tous types de véhicules.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Coordonnées</h4>
+      <p>6 Rue Alphonse Brault<br>94600 Choisy-le-Roi</p>
+      <p><a href="tel:0148527217">01 48 52 72 17</a></p>
+      <p>Lun – Ven : 08h00 – 18h00<br>Samedi : sur rendez-vous</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <p><a href="#services">Services</a></p>
+      <p><a href="#a-propos">À propos</a></p>
+      <p><a href="#avis">Avis clients</a></p>
+      <p><a href="#contact">Contact</a></p>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 HDV Auto — Garage automobile à Choisy-le-Roi.</p>
+    <div class="legal-links">
+      <details class="legal-detail">
+        <summary>Mentions légales</summary>
+        <div class="legal-popup">
+          HDV Auto — Garage automobile, 6 Rue Alphonse Brault, 94600 Choisy-le-Roi. Téléphone : 01 48 52 72 17.
+          SIRET et numéro RCS à compléter par le gérant. Directeur de la publication : le gérant de l'établissement.
+          Hébergement : à préciser selon le prestataire choisi.
+        </div>
+      </details>
+      <details class="legal-detail">
+        <summary>Politique de confidentialité</summary>
+        <div class="legal-popup">
+          Les informations transmises via le formulaire de contact (nom, téléphone, email, message) sont utilisées
+          uniquement pour répondre à votre demande et ne sont ni cédées ni revendues à des tiers. Pour toute
+          question relative à vos données, contactez-nous par téléphone ou via le formulaire de ce site.
+        </div>
+      </details>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // mobile nav toggle
+  const navToggle = document.getElementById('nav-toggle');
+  const mainNav = document.getElementById('main-nav');
+  navToggle.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('open');
+    navToggle.classList.toggle('is-open', isOpen);
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      navToggle.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // contact form (front-end only — à relier à un service d'envoi d'email ou un backend)
+  const form = document.getElementById('contact-form');
+  const success = document.getElementById('form-success');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) { return; }
+    success.style.display = 'block';
+    form.reset();
+    success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+</script>
+
+</body>
+</html>
